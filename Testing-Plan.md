@@ -37,5 +37,12 @@ PASS  tests/dbHelper.test.js
   ✓ Remove valid product and valid warehouse in stock test (2 ms)
   ✓ Get valid warehouse limit test (1 ms)
   ✓ Get invalid warehouse limit test
+
+
+Test Suites: 1 passed, 1 total
+Tests:       30 passed, 30 total
+Snapshots:   0 total
+Time:        0.572 s, estimated 1 s
+Ran all test suites matching /tests\/dbHelper.test.js/i.
 ```
 # API Testing
