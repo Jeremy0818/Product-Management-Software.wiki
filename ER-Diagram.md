@@ -1,1 +1,1 @@
-![ER_diagram.pdf](https://github.com/Jeremy0818/SpaiceCodeChallenge/blob/main/doc/ER_diagram.png)
+<img src="https://github.com/Jeremy0818/SpaiceCodeChallenge/blob/main/doc/ER_diagram.png" width="769.5" height="310.5">
