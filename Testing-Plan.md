@@ -1,1 +1,41 @@
 This is the testing plan of the program.
+
+The automation test is done using a JavaScript Testing Framework called Jest.
+
+# Unit Testing
+
+Database query functions
+```
+PASS  tests/dbHelper.test.js
+  ✓ Empty table test (2 ms)
+  ✓ Insert valid warehouse test (2 ms)
+  ✓ Insert invalid product test (1 ms)
+  ✓ Select all warehouses test (1 ms)
+  ✓ Insert valid product test (1 ms)
+  ✓ Insert invalid product test (1 ms)
+  ✓ Select all products test (1 ms)
+  ✓ Insert valid product and valid warehouse in stock test (1 ms)
+  ✓ Insert invalid product and valid warehouse in stock test
+  ✓ Insert valid product and invalid warehouse in stock test (1 ms)
+  ✓ Insert invalid product and invalid warehouse in stock test
+  ✓ Insert existing product and warehouse in stock test (1 ms)
+  ✓ Update valid product and valid warehouse in stock test (1 ms)
+  ✓ Update invalid product and valid warehouse in stock test
+  ✓ Update valid product and invalid warehouse in stock test (1 ms)
+  ✓ Update invalid product and invalid warehouse in stock test (1 ms)
+  ✓ Select valid warehouse in stock test (1 ms)
+  ✓ Select invalid warehouse in stock test (1 ms)
+  ✓ Select valid product in valid warehouse in stock test
+  ✓ Select invalid product in valid warehouse in stock test
+  ✓ Select valid product in invalid warehouse in stock test (1 ms)
+  ✓ Select invalid product in invalid warehouse in stock test (1 ms)
+  ✓ Get total quantity of existing product in a valid warehouse test (1 ms)
+  ✓ Get total quantity of a valid empty warehouse test
+  ✓ Remove invalid product and invalid warehouse in stock test
+  ✓ Remove invalid product and valid warehouse in stock test (1 ms)
+  ✓ Remove valid product and invalid warehouse in stock test (1 ms)
+  ✓ Remove valid product and valid warehouse in stock test (2 ms)
+  ✓ Get valid warehouse limit test (1 ms)
+  ✓ Get invalid warehouse limit test
+```
+# API Testing
