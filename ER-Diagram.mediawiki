@@ -1,0 +1,1 @@
+[ER_diagram.pdf](https://github.com/Jeremy0818/SpaiceCodeChallenge/doc/ER_diagram.pdf)
