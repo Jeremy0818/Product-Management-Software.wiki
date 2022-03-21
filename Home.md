@@ -4,7 +4,9 @@ Welcome to the SpaiceCodeChallenge wiki!
 
 [ER Diagram](https://github.com/Jeremy0818/Product-Management-Software/wiki/ER-Diagram)
 
+[References](https://github.com/Jeremy0818/Product-Management-Software/wiki/References)
 
+[Testing Plan](https://github.com/Jeremy0818/Product-Management-Software/wiki/Testing-Plan)
 
 ## Tree
 ```
