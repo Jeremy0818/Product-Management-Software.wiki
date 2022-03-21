@@ -41,9 +41,3 @@ List all warehouses.
 LIST WAREHOUSE WAREHOUSE#*
 List information about the warehouse with the given warehouse# along with a listing of all products stocked in the warehouse.
 ```
-
-## Notes
-
-* Command log history is saved to file named "history.log". Currently, the filename is hard coded but can be changed with just a simple modification in the file commandHandler.js line 4.
-
-* The database is currently stored in memory and will not be saved when the program is ended. However, this can be modified easily to store the data in a file so that data persists between different runs.
