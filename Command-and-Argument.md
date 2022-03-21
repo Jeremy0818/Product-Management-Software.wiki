@@ -1,1 +1,0 @@
-This is the documentation of the format for the arguments of each command.
