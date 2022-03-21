@@ -1,1 +1,3 @@
-<img src="https://github.com/Jeremy0818/SpaiceCodeChallenge/blob/main/doc/ER_diagram.png" width="769.5" height="310.5">
+<img src="https://github.com/Jeremy0818/SpaiceCodeChallenge/blob/main/doc/ER_diagram.png" width="1100" height="443.6">
+
+This program uses SQLITE3 (Relational Database Management System) to store all the data. The diagram above helps the user to understand the entities and the relationships between the entities. The primary key of an entity is underlined where dotted line represents optional attributes.
