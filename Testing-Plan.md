@@ -1,6 +1,11 @@
 This is the testing plan of the program.
+The automation test is done using a JavaScript Testing Framework called [Jest](https://jestjs.io/).
 
-The automation test is done using a JavaScript Testing Framework called Jest.
+### Advantages for using Jest:
+1. Easy to use and effective
+2. Lots of examples can be found on the internet
+3. Provides code coverage statistics
+4. Reliable (used by huge companies like Facebook, Twitter, Spotify, Instagram, ...)
 
 # Unit Testing
 
