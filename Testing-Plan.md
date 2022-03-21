@@ -49,3 +49,31 @@ Time:        0.572 s, estimated 1 s
 Ran all test suites matching /tests\/dbHelper.test.js/i.
 ```
 # API Testing
+```
+PASS  tests/command.test.js
+  Add product tests
+    ✓ Add product valid command test (2 ms)
+    ✓ Add product existing product sku test (17 ms)
+  Add warehouse tests
+    ✓ Add warehouse valid command test (1 ms)
+    ✓ Add warehouse existing warehouse num test (3 ms)
+    ✓ Add warehouse invalid warehouse num argument test (2 ms)
+    ✓ Add warehouse invalid limit argument test (1 ms)
+  List products tests
+    ✓ List products valid command test (4 ms)
+  List warehouses tests
+    ✓ List warehouses valid command test (2 ms)
+  List warehouse tests
+    ✓ List warehouse valid command test (2 ms)
+    ✓ List warehouse invalid command test (1 ms)
+  Stock tests
+    ✓ Stock valid command test (3 ms)
+  Unstock tests
+    ✓ Unstock valid command test (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       12 passed, 12 total
+Snapshots:   0 total
+Time:        0.623 s, estimated 1 s
+Ran all test suites matching /tests\/command.test.js/i.
+```
