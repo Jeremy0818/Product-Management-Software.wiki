@@ -57,28 +57,38 @@ Ran all test suites matching /tests\/dbHelper.test.js/i.
 ```
 PASS  tests/command.test.js
   Add product tests
-    ✓ Add product valid command test (2 ms)
-    ✓ Add product existing product sku test (17 ms)
+    ✓ Add product valid command test (3 ms)
+    ✓ Add product existing product sku test (26 ms)
   Add warehouse tests
     ✓ Add warehouse valid command test (1 ms)
-    ✓ Add warehouse existing warehouse num test (3 ms)
-    ✓ Add warehouse invalid warehouse num argument test (2 ms)
-    ✓ Add warehouse invalid limit argument test (1 ms)
+    ✓ Add warehouse existing warehouse num test (2 ms)
+    ✓ Add warehouse invalid warehouse num argument test (1 ms)
+    ✓ Add warehouse invalid limit argument test (2 ms)
   List products tests
     ✓ List products valid command test (4 ms)
   List warehouses tests
-    ✓ List warehouses valid command test (2 ms)
+    ✓ List warehouses valid command test (3 ms)
   List warehouse tests
-    ✓ List warehouse valid command test (2 ms)
-    ✓ List warehouse invalid command test (1 ms)
+    ✓ List warehouse valid command test (3 ms)
+    ✓ List non-existing warehouse test (2 ms)
+    ✓ List invalid warehouse argument test (1 ms)
   Stock tests
-    ✓ Stock valid command test (3 ms)
+    ✓ Stock valid command test (2 ms)
+    ✓ Stock existing product valid command test (1 ms)
+    ✓ Stock invalid product sku test (3 ms)
+    ✓ Stock invalid warehouse num argument test (1 ms)
+    ✓ Stock invalid warehouse num argument test (1 ms)
+    ✓ Stock invalid quantity argument test (1 ms)
   Unstock tests
-    ✓ Unstock valid command test (1 ms)
+    ✓ Unstock valid command test (3 ms)
+    ✓ Unstock invalid product sku test (2 ms)
+    ✓ Unstock invalid warehouse num argument test (1 ms)
+    ✓ Unstock invalid warehouse num argument test (2 ms)
+    ✓ Unstock invalid quantity argument test (1 ms)
 
 Test Suites: 1 passed, 1 total
-Tests:       12 passed, 12 total
+Tests:       22 passed, 22 total
 Snapshots:   0 total
-Time:        0.623 s, estimated 1 s
+Time:        0.508 s, estimated 1 s
 Ran all test suites matching /tests\/command.test.js/i.
 ```
