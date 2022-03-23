@@ -14,17 +14,18 @@ Welcome to the SpaiceCodeChallenge wiki!
 ├── LICENSE
 ├── README.md
 ├── command.js
-├── commandhandler.js
+├── commandHandler.js
 ├── dbHelper.js
 ├── doc
 │   ├── ER_diagram.pdf
 │   └── ER_diagram.png
 ├── fileHelper.js
-├── history.log
 ├── index.js
 ├── package-lock.json
 ├── package.json
 └── tests
     ├── command.test.js
     └── dbHelper.test.js
+
+2 directories, 13 files
 ```
